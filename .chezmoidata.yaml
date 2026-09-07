@@ -201,6 +201,7 @@ packages:
     # Common casks - casks needed on all machines
     common_casks:
 #      - "aerospace" # i3-like tiling window manager for macOS
+      - "omniwm" # Tiling window manager
       - "agentsview" # Browse, search and analyse your past AI coding sessions
       - "anomalyco/tap/hex" # Local voice dictation
 #      - "atuin-desktop" # Runbook editor for terminal workflows
