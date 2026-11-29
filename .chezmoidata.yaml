@@ -105,6 +105,7 @@ packages:
       - "gh"
       - "git"
       - "git-delta"
+      - "gitlab-runner"
       - "gitleaks"
       - "glab"
       - "glances"
