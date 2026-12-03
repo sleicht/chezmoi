@@ -146,6 +146,7 @@ packages:
       - "portop"
       - "postgres-language-server"
       - "pre-commit"
+      - "prek"
       - "pv"
       - "qemu"
       - "qqqa"
