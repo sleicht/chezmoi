@@ -51,6 +51,7 @@ packages:
   darwin:
     # Taps - merged from all sources, deduplicated
     taps:
+      - "anomalyco/tap"
       - "barutsrb/tap"
       - "chang-07/tap"
       - "cj-systems/gitflow-cjs"
@@ -201,6 +202,7 @@ packages:
     common_casks:
       - "aerospace"
       - "agentsview"
+      - "anomalyco/tap/hex"
       - "ardia"
       - "atuin-desktop"
       - "bartender"
@@ -232,6 +234,7 @@ packages:
       - "raindropio"
       - "rascal"
       - "raycast"
+      - "rex-app@snapshot"
       - "skills-manager"
       - "sonarqube-cli"
       - "sublime-text"
