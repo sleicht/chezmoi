@@ -259,8 +259,9 @@
 [gitbutler]
   gitbutlerCommitter = 0
 {{- if eq .machine_type "personal" }}
-  aiOpenAIKeyOption = butlerAPI
-  aiModelProvider = anthropic
+  aiOpenAIKeyOption = bringYourOwn
+  aiModelProvider = openai
+  aiOpenAIModelName = gpt-6-luna
 {{- end }}
 {{- if eq .machine_type "client" }}
   aiModelProvider = ollama
