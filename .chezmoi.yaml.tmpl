@@ -36,20 +36,19 @@ git:
   autoCommit: false
   autoPush: false
 
-diff:
-  command: "idea"
-  args:
-    - "diff"
-    - "{{ `{{ .Destination }}` }}"
-    - "{{ `{{ .Target }}` }}"
+#diff:
+#  command: "bcomp"
+#  args:
+#    - "{{ `{{ .Destination }}` }}"
+#    - "{{ `{{ .Target }}` }}"
 
 merge:
-  command: "idea"
+  command: "bcomp"
   args:
-    - "merge"
     - "{{ `{{ .Destination }}` }}"
     - "{{ `{{ .Source }}` }}"
     - "{{ `{{ .Target }}` }}"
+    - "{{ `{{ .Source }}` }}"
 
 {{- if ne $machineType "container" }}
 encryption: "age"
