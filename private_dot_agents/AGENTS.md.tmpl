@@ -87,8 +87,13 @@ give a brief `step → verification` plan. Prefer tests that reproduce invalid i
 
 ## Subagents
 
-- Complex work (design, multi-file implementation, hard reasoning): subagent using the strongest available reasoning model (high reasoning effort where configurable).
-- Simpler work (web research, lookups, mechanical edits, summaries): subagent using a fast, lighter mid-tier model (lower reasoning effort where configurable).
+- **When to delegate:** parallelisable independent tasks, heavy exploration/research that would bloat main context, or fresh-context review/verification passes.
+- **When to stay in main context:** trivial lookups, small single-file edits, or tightly coupled sequential steps where handoff overhead outweighs the benefit.
+- **How to brief:** give a self-contained prompt with goal, explicit scope/paths, constraints, and expected concise output (summaries/diffs, not raw dumps).
+- **Parallelism & ownership:** run independent read-only or disjoint tasks in parallel; give parallel writers non-overlapping file ownership and sequence dependent work.
+- **Integration:** verify and synthesise subagent outputs before acting on or reporting them.
+- **Complex work** (design, multi-file implementation, hard reasoning): subagent using the strongest available reasoning model (high reasoning effort where configurable).
+- **Simpler work** (web research, lookups, mechanical edits, summaries): subagent using a fast, lighter mid-tier model (lower reasoning effort where configurable).
 
 Confirmed assumptions and conventions bind the session. Apply them without 
 re-asking; before breaking one, state which and why. Before acting, surface unresolved decisions relevant to the current request.
