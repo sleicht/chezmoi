@@ -145,6 +145,14 @@ run = 'move-window-to-workspace 3'
 app-id = 'org.ren.rencal'
 run = 'move-window-to-workspace 3'
 
+[[rules]]
+app-id = 'com.ardia.browser'
+run = 'move-window-to-workspace 3'
+
+[[rules]]
+app-id = 'co.bytemail.ByteMail'
+run = 'move-window-to-workspace 3'
+
 # Workspace 4: chat
 [[rules]]
 app-id = 'ch.threema.threema-desktop'
@@ -165,6 +173,10 @@ run = 'move-window-to-workspace 5'
 
 [[rules]]
 app-id = 'com.anthropic.claudefordesktop'
+run = 'move-window-to-workspace 5'
+
+[[rules]]
+app-id = 'com.openai.codex'
 run = 'move-window-to-workspace 5'
 
 [mode.main]
