@@ -109,6 +109,7 @@ packages:
       - "gitlab-runner"
       - "gitleaks"
       - "glab"
+      - "glab-tui"
       - "glances"
       - "gnu-sed"
       - "gnupg"
