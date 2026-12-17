@@ -204,7 +204,6 @@ packages:
       - "aerospace"
       - "agentsview"
       - "anomalyco/tap/hex"
-      - "ardia"
       - "atuin-desktop"
       - "bartender"
       - "bb"
@@ -271,9 +270,6 @@ packages:
       - "pipx"
       - "protobuf"
       - "witr"
-      # rbenv removed - mise manages ruby
-      # rust removed - mise manages rust via stable channel
-      # volta removed - mise replaces volta for node management
 
     # Client-specific casks
     client_casks:
@@ -316,13 +312,12 @@ packages:
       - "exercism"
       - "firebase-cli"
       - "hledger"
-      # rbenv removed - mise manages ruby
-      # rust removed - mise manages rust via stable channel
       - "tailscale"
 
     # Personal-specific casks
     personal_casks:
       - "affinity"
+      - "ardia"
       - "balenaetcher"
       - "bytemail"
       - "calibre"
