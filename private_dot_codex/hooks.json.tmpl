@@ -1,6 +1,5 @@
 {
   "hooks": {
-    "PermissionRequest": [],
     "PostToolUse": [
       {
         "hooks": [
@@ -55,10 +54,20 @@
       {
         "hooks": [
           {
-            "type": "command",
             "command": "/bin/sh -c 'rex __internal session-start --agent codex 2>/dev/null || true'",
+            "statusMessage": "Loading Rex terminal context",
             "timeout": 5,
-            "statusMessage": "Loading Rex terminal context"
+            "type": "command"
+          }
+        ]
+      },
+      {
+        "hooks": [
+          {
+            "command": "agentsview memory session-start --hook",
+            "commandWindows": "& 'agentsview' 'memory' 'session-start' '--hook'",
+            "timeout": 10,
+            "type": "command"
           }
         ]
       }
@@ -91,8 +100,6 @@
         ]
       }
     ],
-    "SubagentStart": [],
-    "SubagentStop": [],
     "UserPromptSubmit": [
       {
         "hooks": [
