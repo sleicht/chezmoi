@@ -1,11 +1,9 @@
 {
-  "settings": {
-    "toolPrefix": "server",
-    "directTools": false
-  },
+  "$schema": "https://pi.dev/schemas/mcp.schema.json",
   "mcpServers": {
     "intellij": {
-      "url": "http://127.0.0.1:64343/stream"
+      "url": "http://127.0.0.1:64343/stream",
+      "description": "IntelliJ IDEA code intelligence, symbol search, refactoring, inspections, and project navigation."
     },
     "agent-search": {
       "command": "$HOME/.local/bin/uv",
@@ -16,17 +14,17 @@
         "$HOME/git/stuff/agent-search/mcp-server",
         "python",
         "server.py"
-      ]
+      ],
+      "description": "Semantic search over local repositories and agent knowledge."
     },
     "sanitas-developer-tools": {
-      "url": "https://mcp.gcp.sanet17.ch/mcp"
+      "url": "https://mcp.gcp.sanet17.ch/mcp",
+      "description": "Public web search and read-only search/lookup across Sanitas GitLab, Jira, and Confluence."
     },
     "sonarqube": {
       "command": "sonar",
-      "args": [
-        "run",
-        "mcp"
-      ]
+      "args": ["run", "mcp"],
+      "description": "SonarQube code quality, security issues, hotspots, and quality gate analysis."
     }
   }
 }
