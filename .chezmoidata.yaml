@@ -201,50 +201,50 @@ packages:
 
     # Common casks - casks needed on all machines
     common_casks:
-      - "aerospace"
-      - "agentsview"
-      - "anomalyco/tap/hex"
-      - "atuin-desktop"
-      - "bartender"
-      - "bb"
-      - "beyond-compare"
-      - "bitwarden"
-      - "capso"
-      - "chatgpt"
-      - "claude"
-      - "claude-code@latest"
-      - "codex"
-      - "crisp"
-      - "dash"
-      - "devpod"
-      - "finicky"
-      - "fman"
-      - "gcloud-cli"
-      - "ghostty"
-      - "git-credential-manager"
-      - "gitbutler"
-      - "homerow"
-      - "hotkeyclash"
-      - "jetbrains-toolbox"
-      - "karabiner-elements"
-      - "kotlin-lsp"
-      - "manaflow-ai/cmux/cmux"
-      - "obsidian"
-      - "opencode-desktop"
-      - "raindropio"
-      - "rascal"
-      - "raycast"
-      - "rex-app"
-      - "skills-manager"
-      - "sonarqube-cli"
-      - "sublime-text"
-      - "t3-code-cli"
-      - "t3-code@nightly"
-      - "tolaria"
-      - "uhk-agent"
-      - "whatcable"
-      - "wooshy"
-      - "zen"
+#      - "aerospace" # i3-like tiling window manager for macOS
+      - "agentsview" # Browse, search and analyse your past AI coding sessions
+      - "anomalyco/tap/hex" # Local voice dictation
+#      - "atuin-desktop" # Runbook editor for terminal workflows
+#      - "bartender" # Menu bar icon organiser
+#      - "bb" # IDE for running and orchestrating coding agents
+      - "beyond-compare" # Compare files and folders
+      - "bitwarden" # Open source desktop password manager with encrypted vault and autofilling
+#      - "capso" # Screenshot and screen recording tool
+      - "chatgpt" # OpenAI's official ChatGPT desktop app
+      - "claude" # Anthropic's official Claude AI desktop app
+      - "claude-code@latest" # Terminal-based AI coding assistant
+      - "codex" # OpenAI's coding agent that runs in your terminal
+      - "crisp" # Menu bar display manager: DDC brightness, HiDPI, presets, virtual displays
+      - "dash" # API documentation browser and code snippet manager
+      - "devpod" # UI to create reproducible developer environments based on a devcontainer.json
+      - "finicky" # Utility for customizing which browser to start
+#      - "fman" # Dual-pane file manager
+      - "gcloud-cli" # Set of tools to manage resources and applications hosted on Google Cloud
+      - "ghostty" # Terminal emulator that uses platform-native UI and GPU acceleration
+      - "git-credential-manager" # Cross-platform Git credential storage for multiple hosting providers
+      - "gitbutler" # Git client for simultaneous branches on top of your existing workflow
+#      - "homerow" # Keyboard shortcuts for every button on your screen
+      - "hotkeyclash" # Keyboard shortcut conflict detector
+      - "jetbrains-toolbox" # JetBrains tools manager
+      - "karabiner-elements" # Keyboard customiser
+      - "kotlin-lsp" # Official Kotlin Language Server
+#      - "manaflow-ai/cmux/cmux" # Native macOS terminal with vertical tabs for AI coding agents
+#      - "obsidian" # Knowledge base that works on top of a local folder of plain text Markdown files
+#      - "opencode-desktop" # AI coding agent desktop client
+      - "raindropio" # All-in-one bookmark manager
+      - "rascal" # Fast, keyboard-first Finder replacement
+      - "raycast" # Control your tools with a few keystrokes
+      - "rex-app" # Terminal multiplexer with persistent sessions
+      - "skills-manager" # Manage, sync, and organise AI agent skills across coding tools
+      - "sonarqube-cli" # Code quality and security for terminal workflows, scripts, and AI agents
+      - "sublime-text" # Text editor for code, markup and prose
+      - "t3-code-cli" # Server and command-line interface for T3 Code
+      - "t3-code@nightly" # Minimal GUI for AI code agents
+#      - "tolaria" # Markdown knowledgebase manager
+      - "uhk-agent" # Configuration application for the Ultimate Hacking Keyboard
+      - "whatcable" # Menu bar app for USB-C cable diagnostics
+#      - "wooshy" # Click and more on UI Elements through typing
+      - "zen" # Gecko based web browser
 
     # Client-specific brews
     client_brews:
@@ -273,38 +273,37 @@ packages:
 
     # Client-specific casks
     client_casks:
-      - "android-commandlinetools"
-      - "atuin-desktop"
-      - "bruno"
-      - "camunda-modeler"
-      - "claude-devtools"
-      - "confluent-cli"
-      - "font-zxgamut"
-      - "google-chrome@beta"
-      - "gpg-suite"
-      - "handy"
-      - "jdk-mission-control"
-      - "jprofiler"
-      - "keepassxc"
-      - "keycastr"
-      - "keystore-explorer"
-      - "logi-options+"
-      - "logitech-g-hub"
-      - "luxury-yacht"
-      - "miniconda"
-      - "miro"
-      - "mouseless@preview"
-      - "opcode"
-      - "oracle-jdk"
-      - "podman-desktop"
-      - "soapui"
-      - "tablepro"
-      - "tabularis"
-      - "transcribex"
-      - "utm@beta"
-      - "visual-studio-code"
-      - "voiceink"
-      - "yubico-authenticator"
+      - "android-commandlinetools" # Command-line tools for building and debugging Android apps
+      - "bruno" # Open source IDE for exploring and testing APIs
+      - "camunda-modeler" # Workflow and Decision Automation Platform
+#      - "claude-devtools" # Visualise and analyse Claude Code session executions
+      - "confluent-cli" # Enables developers to manage Confluent Cloud or Confluent Platform
+#      - "font-zxgamut" # Geometric sans serif family with a range of weights
+      - "google-chrome@beta" # Web browser
+      - "gpg-suite" # Tools to protect your emails and files
+#      - "handy" # Speech to text application
+      - "jdk-mission-control" # Tools to manage, monitor, profile and troubleshoot Java applications
+      - "jprofiler" # Java profiler
+      - "keepassxc" # Password manager app
+#      - "keycastr" # Open-source keystroke visualiser
+      - "keystore-explorer" # GUI replacement for the Java command-line utilities keytool and jarsigner
+      - "logi-options+" # Software for Logitech devices
+      - "logitech-g-hub" # Support for Logitech G gear
+      - "luxury-yacht" # Desktop app for managing Kubernetes clusters
+      - "miniconda" # Minimal installer for conda
+      - "miro" # Online collaborative whiteboard platform
+      - "mouseless@preview" # Mouse control with the keyboard
+#      - "opcode" # GUI app and toolkit for Claude Code
+      - "oracle-jdk" # JDK from Oracle
+      - "podman-desktop" # Browse, manage, inspect containers and images
+      - "soapui" # API testing tool
+#      - "tablepro" # Native database client for many database types
+      - "tabularis" # Lightweight database management tool
+      - "transcribex" # Local AI transcription app
+      - "utm@beta" # Virtual machines UI using QEMU
+#      - "visual-studio-code" # Open-source code editor
+      - "voiceink" # Voice to text app
+      - "yubico-authenticator" # Full-featured companion app to the YubiKey
 
     # Personal-specific brews
     personal_brews:
@@ -316,58 +315,58 @@ packages:
 
     # Personal-specific casks
     personal_casks:
-      - "affinity"
-      - "ardia"
-      - "balenaetcher"
-      - "bytemail"
-      - "calibre"
-      - "cardhop"
-      - "chiri"
-      - "cleanmymac"
-      - "coderabbit"
-      - "daisydisk"
-      - "devtoys"
-      - "dropbox"
-      - "fantastical"
-      - "google-chrome"
-      - "google-earth-pro"
-      - "gpg-suite-no-mail"
-      - "istherenet"
-      - "jaikoz"
-      - "junie"
-      - "kdrive"
-      - "kobo"
-      - "kugelblitz"
-      - "logi-options+"
-      - "logseq"
-      - "macpulse"
-      - "mikker/tap/dinky"
-      - "mirai"
-      - "mouseless@preview"
-      - "ngrok"
-      - "nvidia-geforce-now"
-      - "ollama-app"
-      - "onlyoffice"
-      - "opencodex"
-      - "openusage"
-      - "orbstack"
-      - "raycast-glaze"
-      - "readdle-spark"
-      - "rencal"
-      - "roon"
-      - "rustgis"
-      - "slack"
-      - "stats"
-      - "steam"
-      - "swipeaerospace"
-      - "tapmap"
-      - "the-unarchiver"
-      - "thecommander"
-      - "tidal"
-      - "ubersicht"
-      - "virtualbox"
-      - "vlc"
-      - "xld"
+      - "affinity" # Image editing and design software
+      - "ardia" # Chromium-based web browser with a vertical tab sidebar
+      - "balenaetcher" # Tool to flash OS images to SD cards and USB drives
+      - "bytemail" # Email client with an AI assistant
+      - "calibre" # E-books management software
+      - "cardhop" # Contacts manager
+      - "chiri" # CalDAV-compatible task management app
+      - "cleanmymac" # Tool to remove unnecessary files and folders from disk
+      - "coderabbit" # AI code review CLI
+      - "daisydisk" # Disk space visualiser
+      - "devtoys" # Utilities designed to make common development tasks easier
+      - "dropbox" # Client for the Dropbox cloud storage service
+      - "fantastical" # Calendar software
+      - "google-chrome" # Web browser
+      - "google-earth-pro" # Virtual globe
+      - "gpg-suite-no-mail" # Tools to protect your files
+      - "istherenet" # Your internet connection status at a glance
+      - "jaikoz" # Audio tag editor
+      - "junie" # AI coding agent by JetBrains
+      - "kdrive" # Client for the kDrive collaborative cloud storage service
+      - "kobo" # Desktop reader for Kobo eBooks
+      - "kugelblitz" # 3D globe and atlas for exploring geodata
+      - "logi-options+" # Software for Logitech devices
+      - "logseq" # Privacy-first, open-source platform for knowledge sharing and management
+      - "macpulse" # System monitoring dashboard with historical analytics
+      - "mikker/tap/dinky" # Tiling window manager for macOS using native Spaces
+      - "mirai" # Inference engine for AI models
+      - "mouseless@preview" # Mouse control with the keyboard
+      - "ngrok" # Reverse proxy, secure introspectable tunnels to localhost
+      - "nvidia-geforce-now" # Cloud gaming platform
+      - "ollama-app" # Get up and running with large language models locally
+      - "onlyoffice" # Document editor
+      - "opencodex" # Proxy that connects AI coding agents to other LLM providers
+      - "openusage" # AI usage tracker for Cursor, Claude Code, Codex, Copilot and more
+      - "orbstack" # Replacement for Docker Desktop
+      - "raycast-glaze" # Create desktop apps by chatting with AI
+      - "readdle-spark" # Email client
+      - "rencal" # Desktop calendar
+      - "roon" # Music player
+      - "rustgis" # GIS platform
+      - "slack" # Team communication and collaboration software
+      - "stats" # System monitor for the menu bar
+      - "steam" # Video game digital distribution service
+      - "swipeaerospace" # Switch AeroSpace workspaces with trackpad swipes
+      - "tapmap" # Visualise network connections on an interactive world map
+      - "the-unarchiver" # Unpacks archive files
+      - "thecommander" # Dual-panel file manager inspired by Total Commander
+      - "tidal" # Music streaming service with high fidelity sound and hi-def video quality
+      - "ubersicht" # Run commands and display their output on the desktop
+      - "virtualbox" # Virtualiser for arm64 hardware
+      - "vlc" # Multimedia player
+      - "xld" # Lossless audio decoder
 
     # Fonts - common to all machines
     fonts:
