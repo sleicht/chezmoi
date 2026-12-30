@@ -65,7 +65,6 @@ packages:
       - "neurosnap/tap"
       - "nikitabobko/tap"
       - "olets/tap"
-      - "phibrowser/tap"
       - "rcmdnk/file"
       - "vet-run/vet"
 
@@ -307,6 +306,7 @@ packages:
 
     # Personal-specific brews
     personal_brews:
+      - "ada"
       - "bats-core"
       - "exercism"
       - "firebase-cli"
@@ -340,16 +340,19 @@ packages:
       - "logi-options+" # Software for Logitech devices
       - "logseq" # Privacy-first, open-source platform for knowledge sharing and management
       - "macpulse" # System monitoring dashboard with historical analytics
+      - "magpie" # Model gateway for AI coding agents
       - "mikker/tap/dinky" # Tiling window manager for macOS using native Spaces
       - "mirai" # Inference engine for AI models
       - "mouseless@preview" # Mouse control with the keyboard
       - "ngrok" # Reverse proxy, secure introspectable tunnels to localhost
       - "nvidia-geforce-now" # Cloud gaming platform
       - "ollama-app" # Get up and running with large language models locally
+      - "omlx" # LLM inference server for Apple silicon
       - "onlyoffice" # Document editor
       - "opencodex" # Proxy that connects AI coding agents to other LLM providers
       - "openusage" # AI usage tracker for Cursor, Claude Code, Codex, Copilot and more
       - "orbstack" # Replacement for Docker Desktop
+      - "raycast-agents" # Client for AI coding agents
       - "raycast-glaze" # Create desktop apps by chatting with AI
       - "readdle-spark" # Email client
       - "rencal" # Desktop calendar
@@ -358,6 +361,7 @@ packages:
       - "slack" # Team communication and collaboration software
       - "stats" # System monitor for the menu bar
       - "steam" # Video game digital distribution service
+      - "strata-files" # Dual-pane file manager
       - "swipeaerospace" # Switch AeroSpace workspaces with trackpad swipes
       - "tapmap" # Visualise network connections on an interactive world map
       - "the-unarchiver" # Unpacks archive files
